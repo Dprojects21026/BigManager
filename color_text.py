@@ -7,11 +7,16 @@ def Color(
         pass
 
     colors = {
-        "red": (255,0,0),
+        "red": (155,0,0),
+        "light red": (255,0,0),
         "green": (0,255,0),
-        "blue": (0,0,255),
-        "yellow": (255,255,0),
-        "purple": (255,0,255)
+        "blue": (0,0,155),
+        "yellow": (155,155,0),
+        "purple": (150,0,155),
+        "pink": (255,0,255),
+        "black": (0,0,0),
+        "white": (255,255,255),
+        "light blue": (0,0,255),
     }
     rgb = (255,255,255)
     if not rgb_sys:

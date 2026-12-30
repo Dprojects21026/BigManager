@@ -1,3 +1,4 @@
+from __future__ import annotations
 from types import FunctionType
 function = FunctionType
 from pathlib import Path

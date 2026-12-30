@@ -2,7 +2,7 @@ import json
 import os
 import shutil
 from pathlib import Path
-from color_text import Color
+from .color_text import Color
 
 class InfoNotEntered(Exception):
     pass

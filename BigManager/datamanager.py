@@ -1,5 +1,5 @@
 from typing import Any
-from BigManager.assets import *
+from .assets import *
 import json
 from pathlib import Path
 

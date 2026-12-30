@@ -1,0 +1,5 @@
+pyproject.toml
+BigManager.egg-info/PKG-INFO
+BigManager.egg-info/SOURCES.txt
+BigManager.egg-info/dependency_links.txt
+BigManager.egg-info/top_level.txt

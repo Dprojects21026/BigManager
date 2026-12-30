@@ -1,9 +1,9 @@
 from types import FunctionType
 function = FunctionType
 from pathlib import Path
-from BigManager.assets import printm
+from .assets import printm
 from kivy.uix.screenmanager import ScreenManager, Screen
-from datamanager import DataManager
+from .datamanager import DataManager
 from kivy.uix.widget import Widget
 
 class BigManager(ScreenManager):
